@@ -140,7 +140,7 @@ fi \
 %{nil}
 
 %define generate_key() \
-ssh-keygen -t rsa -P '' -C "$(hostname -s)" -f "%{atlas_newkey}" \
+ssh-keygen -t ed25519 -P '' -C "$(hostname -s)" -f "%{atlas_newkey}" \
 chown -R "%{atlas_user}:%{atlas_group}" "%{atlas_newkey}" \
 chown -R "%{atlas_user}:%{atlas_group}" "%{atlas_newkey}.pub" \
 %{nil}
