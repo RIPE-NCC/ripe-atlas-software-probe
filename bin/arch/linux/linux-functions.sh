@@ -120,8 +120,8 @@ kill_perds()
 }
 kill_telnetd()
 {
-	if [ -f $STATUS_DIR/telnetd-port$TELNETD_PORT-pid.vol ] ; then
-		kill -9 `tail -1 $STATUS_DIR/telnetd-port$TELNETD_PORT-pid.vol` 2>/dev/null
+	if [ -f $RUN_DIR/telnetd-port$TELNETD_PORT-pid.vol ] ; then
+		kill -9 `tail -1 $RUN_DIR/telnetd-port$TELNETD_PORT-pid.vol` 2>/dev/null
 	fi
 }
 get_sos_server()
